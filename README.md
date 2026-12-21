@@ -8,6 +8,12 @@
   <img src="https://img.shields.io/badge/LAU-COE%20546%20·%20Fall%202026-6366f1?style=flat-square" alt="LAU COE 546">
 </p>
 
+<p>
+  <a href="https://sara-darwishh.github.io/FraudShield-Credit-Card-Fraud-Detection/presentation/FraudShield_Show.html"><img src="https://img.shields.io/badge/▶%20Open%20the%20presentation-6366f1?style=for-the-badge" alt="Open the presentation"></a>
+  <a href="https://sara-darwishh.github.io/FraudShield-Credit-Card-Fraud-Detection/report/FraudShield_Report.pdf"><img src="https://img.shields.io/badge/📄%20Read%20the%20report%20(PDF)-a855f7?style=for-the-badge" alt="Read the report"></a>
+  <a href="notebooks/FraudShield.ipynb"><img src="https://img.shields.io/badge/📓%20View%20the%20notebook-22d3ee?style=for-the-badge" alt="View the notebook"></a>
+</p>
+
 ![The model arena: four classifiers ranked by average precision](assets/fs-arena.jpg)
 
 > **Research question.** Can we reduce the cost of missed fraud and false alerts by changing **only the decision threshold** of an already-trained model?
@@ -47,7 +53,7 @@ The 20:1 ratio is an assumption, not a measured bank cost, so the analysis was r
 ```
 ├── notebooks/FraudShield.ipynb   full pipeline, with all outputs
 ├── report/FraudShield_Report.pdf six-page project report
-├── presentation/FraudShield_Show.html   interactive presentation (open in Chrome or Edge)
+├── presentation/FraudShield_Show.html   interactive presentation (use the button above, or open the file in Chrome or Edge)
 ├── data/                         put creditcard.csv here (see below)
 └── assets/                       figures used in this README
 ```
