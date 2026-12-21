@@ -9,8 +9,8 @@
 </p>
 
 <p>
-  <a href="https://sara-darwishh.github.io/FraudShield-Credit-Card-Fraud-Detection/presentation/FraudShield_Show.html"><img src="https://img.shields.io/badge/▶%20Open%20the%20presentation-6366f1?style=for-the-badge" alt="Open the presentation"></a>
-  <a href="https://sara-darwishh.github.io/FraudShield-Credit-Card-Fraud-Detection/report/FraudShield_Report.pdf"><img src="https://img.shields.io/badge/📄%20Read%20the%20report%20(PDF)-a855f7?style=for-the-badge" alt="Read the report"></a>
+  <a href="https://htmlpreview.github.io/?https://github.com/sara-darwishh/FraudShield-Credit-Card-Fraud-Detection/blob/main/presentation/FraudShield_Show.html"><img src="https://img.shields.io/badge/▶%20Open%20the%20presentation-6366f1?style=for-the-badge" alt="Open the presentation"></a>
+  <a href="https://github.com/sara-darwishh/FraudShield-Credit-Card-Fraud-Detection/blob/main/report/FraudShield_Report.pdf"><img src="https://img.shields.io/badge/📄%20Read%20the%20report%20(PDF)-a855f7?style=for-the-badge" alt="Read the report"></a>
   <a href="notebooks/FraudShield.ipynb"><img src="https://img.shields.io/badge/📓%20View%20the%20notebook-22d3ee?style=for-the-badge" alt="View the notebook"></a>
 </p>
 
